@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Read(D:\\Chrome Downloads\\Setup/**)"
-    ]
-  }
-}
