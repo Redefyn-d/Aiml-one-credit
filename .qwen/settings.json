@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(D:\\Chrome Downloads\\Setup/**)",
+      "Bash(npm run *)",
+      "Bash(npm install)"
+    ]
+  },
+  "$version": 3
+}
